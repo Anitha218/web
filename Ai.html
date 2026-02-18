@@ -1,0 +1,250 @@
+<html>
+    <head>
+        <style>
+            *{
+                margin-left: 45px;
+                margin-right: 45px;
+                background-color: white;
+            }
+            #navbar{
+                background-color: black;
+                height: 70px;
+                display: flex;
+                box-sizing: border-box;
+                border-radius: 10px;
+            }
+            
+            #navbar ul{
+            
+                background-color:transparent ;
+                display: inline-block;
+                margin-right: 20px;
+                margin-top: 15px;
+                margin-left: -5px;
+        
+    
+            }
+            #navbar ul li{
+                float: left;
+                background-color:transparent;
+                color:whitesmoke; 
+                display: inline;
+                margin-right: 0px;
+                font-size: 20px;
+                margin-top: 10px;  
+            }
+            #navbar-brand{
+                height: 70px;
+                line-height: 10px;
+                margin-left: 0px;
+                margin-right: 0px;
+                box-sizing: border-box;
+                background-color: transparent;
+            }
+            #navbar-brand h3{
+                font-size: 20px;
+                margin-top: 10px;
+                background-color: transparent;
+                color: whitesmoke;
+            }
+            #navbar-brand h2{
+                font-size: 30px;
+                background-color: transparent;
+                color: whitesmoke;
+            }
+            #navbar ul li a{
+                margin-left: 0px;
+                margin-right: 0px;
+                text-decoration: none;
+                background-color: transparent;
+                color: white;
+            }
+            #navbar ul li button{
+                background-color:black;
+                color:white;
+                margin-right: 0px;
+                margin-left: 20px;
+                border-radius: 10px;
+
+            }
+            #navbar ul li button:hover{
+                color:white;
+                background-color: black;  
+            }
+                
+            #a{
+                background-color: yellow;
+                border-radius: 10px;
+                height: 40px;
+                width:200px;
+                text-align: center;
+                margin-top: 15px;
+                margin-right: 50px;
+                
+
+            }
+            #a span{
+                background-color: transparent;
+                font-size: 20px;
+            
+
+            }
+            #yu{
+                margin-left: 50px;
+                width: 70%;
+            }
+            h1{
+                margin-top: 50px;
+                height: 60px;
+                margin-left: 0px;
+                margin-right: 0px;
+                background-color: aliceblue;
+                border-radius: 10px;
+                align-content: center;
+                
+            }
+            #mot h1{
+                margin-left: 0px;
+                margin-right: 0px;
+                
+            }
+            #mot pre{
+                font-size: 15px;
+            }
+            #s{
+                font-size: 15px;
+                
+            }
+            #w{
+                font-size: 15px;
+                
+            }
+            #r{
+                font-size: 15px;
+            }#abc{
+                width: 400px;
+                margin-left: -90px;
+        
+                margin-right: 0px;
+                
+                
+            }
+            
+            #abc ul {
+                display: flex;
+                list-style: none;
+                margin-left: -20px;
+
+                margin-top: 70px;
+                
+                
+               
+            }
+            #abc ul li {
+               
+                margin-left: 0px;
+            }      
+            
+
+</style>
+</head>
+<body>
+    <div id="navbar">
+        <div id="navbar-brand">
+            <h3>DEVELOPER</h3>
+            <h2>SCHOOL</h2>
+        </div>
+        <ul>
+            <li><a href="ten.html">Home</a></li>
+            <li><a href="courses.html">courses</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="Ai.html">Ai</a></li>
+            <li><button>login</button></li>
+            <li><button>signup</button></li>
+            
+        </ul>
+        <button id="a"><span>whatsapp</span></button> 
+        </div>
+        <div id="yu">
+        <h1>  AI prompts</h1>
+        </div>
+        <div id="mot">
+                <h1>Resume:professional summary</h1>
+            
+<pre> want you to act like a professional resume writer. 
+Please create a professional summary for my resume based on the following details:
+- Years of experience: [X years]
+- Technologies worked on: [List technologies here, separated by commas]
+- Topics/Tasks worked on: [List topics/tasks here, separated by commas]
+Guidelines for the professional summary:
+- Start with a line summarizing total experience and key technologies.
+- Use short, clear bullet points (not long paragraphs).
+- Highlight "hands-on experience" and practical tasks.
+- Include important topics like API integrations, error handling, security practices if mentioned.
+- Mention abilities like debugging, fixing bugs quickly, guiding/helping team if relevant.
+- Keep the tone professional, concise, and focused on skills.
+- Ensure the content is ATS (Applicant Tracking System) friendly.
+- Avoid unnecessary soft skills unless directly related to technical work.
+Output format:
+- Heading: "Professional Summary:"
+- Then, bullet points listing the experience.
+Now, based on my details, generate the professional summary.</pre>
+            
+        </div>
+<div id="s">
+    <h1>code:error fixing</h1>
+    <pre>"Here is my [language] code: [your-code] and 
+I'm getting this error: [error-message]. 
+Please help me fix it and explain why it’s wrong."
+
+Example:
+"Here is my Python code: for i in range(numbers): and I'm getting this error: TypeError: 'list' object cannot be interpreted as an
+ integer. Please help me fix it and explain why."</pre>
+</div>
+<div id="w">
+    <h1>Code: Generate Code for a Task</h1>
+    <pre>"Write a [language] code to [specific-task]. Explain each step briefly." Example: "Write a Node.js code to create a login API with
+email and password validation. Explain each step briefly."</pre>
+</div>
+<div id="r">
+    <h1>Code: Learn a New Concept</h1>
+    <pre>"Teach me [language] [concept] like I'm a beginner. Give examples too." Example: "Teach me Java loops like I’m a beginner. Give
+ examples too."</pre>
+
+</div>
+<div id="abc">
+            <ul>
+                <li><h3>SoftwareSchool</h3>
+               <p>learn from industry experts and become job ready in 6 months</p>
+                </li>
+                <li><h3>company</h3>
+                    <p>carrer</p>
+                    <p>Blog</p>
+                </li>
+                <li><h3>resources</h3>
+                    <p>refund policy</p>
+                    <p>policy</p>
+                    <p>terms</p>
+            
+                </li> 
+                <li><h3>Social connect</h3>
+                <p>youtube</p>
+                <p>linkedin</p>
+                <p>discord</p>
+                <p>facebook</p>
+                <p>instagram</p>
+                </li>
+                <li>
+                    <h3>Contact</h3>
+                    <p>HIG chitrapuri colony,manikonda,hyderabad,telangana</p>
+                    <p>contact@softschool.co</p>
+                    <p>whtsapp us</p>
+                    <p>2676675211</p>
+                </li>
+            </ul>
+        </div>
+
+        
+
+</body>
+</html>
